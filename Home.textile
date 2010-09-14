@@ -1,1 +1,1 @@
-Welcome to the mapgen2 wiki!
+Mapgen2 generates polygon maps that can be rendered into tile/bitmap maps. The polygon structure can be used for game features such as towns, roads, quests, pathfinding, etc.

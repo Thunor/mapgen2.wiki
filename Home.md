@@ -1,0 +1,1 @@
+Welcome to the mapgen2 wiki!
